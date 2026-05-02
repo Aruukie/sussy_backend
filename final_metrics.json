@@ -1,0 +1,16 @@
+{
+  "session_id": "SESS-20260413-JPWC",
+  "started_at": "2026-04-13T16:09:27.336969Z",
+  "generated_at": "2026-04-13T16:18:20.397454Z",
+  "frames": 265,
+  "tp_count": 0,
+  "fp_count": 264,
+  "fn_count": 0,
+  "tn_count": 1,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1_score": 0.0,
+  "auc_roc": 0.0,
+  "config_mode": "LIVE_DEMO",
+  "truth_source": "hold_c"
+}

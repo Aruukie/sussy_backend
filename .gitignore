@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+
+OLD SERVER FILES/
+recordings_sessions/
+session_reports/
+server_10_c.py
+server_v10_c.py
+server_v10_local.py
+server_v10_n.py
